@@ -1,14 +1,14 @@
 # Zomato Quests: A Case Study on Gamified Food Discovery
 
-[cite_start]This repository contains the final presentation for a product case study proposing a new feature for Zomato called **"Quests"**[cite: 51]. This feature is designed to enhance the 'Dining Out' experience by solving key user and business challenges.
+This repository contains the final presentation for a product case study proposing a new feature for Zomato called **"Quests"**[cite: 51]. This feature is designed to enhance the 'Dining Out' experience by solving key user and business challenges.
 
 ## The Challenge: The Paradox of Choice
 
-[cite_start]Zomato's extensive restaurant directory, while a major asset, often leads to the "Paradox of Choice"[cite: 48, 49]. [cite_start]Users are faced with too many options, leading to anxiety, indecision, and "discovery fatigue"[cite: 49, 57]. [cite_start]This results in stagnant user engagement for the 'Dining Out' feature [cite: 59] [cite_start]and causes thousands of high-quality "hidden gem" restaurants to remain undiscovered by the majority of users[cite: 60, 61].
+Zomato's extensive restaurant directory, while a major asset, often leads to the "Paradox of Choice"[cite: 48, 49]. [cite_start]Users are faced with too many options, leading to anxiety, indecision, and "discovery fatigue"[cite: 49, 57]. [cite_start]This results in stagnant user engagement for the 'Dining Out' feature [cite: 59] [cite_start]and causes thousands of high-quality "hidden gem" restaurants to remain undiscovered by the majority of users[cite: 60, 61].
 
 ## The Solution: Zomato Quests
 
-[cite_start]**Zomato Quests** is a gamified social dining adventure designed to solve this problem[cite: 52, 53]. [cite_start]The feature introduces themed missions, or "Quests," curated by trusted food creators and influencers[cite: 52]. [cite_start]These quests guide users on a fun, structured journey to discover the best food their city has to offer, transforming the passive discovery process into an engaging, habit-forming experience[cite: 70].
+**Zomato Quests** is a gamified social dining adventure designed to solve this problem[cite: 52, 53]. [cite_start]The feature introduces themed missions, or "Quests," curated by trusted food creators and influencers[cite: 52]. [cite_start]These quests guide users on a fun, structured journey to discover the best food their city has to offer, transforming the passive discovery process into an engaging, habit-forming experience[cite: 70].
 
 ### Key Features
 * [cite_start]**Influencer-Curated Missions:** Themed adventures like "The Ultimate MOMO Crawl" [cite: 65] [cite_start]or "Bangalore's Global Food Trail" [cite: 64] [cite_start]created by trusted foodies[cite: 52].
@@ -39,4 +39,4 @@ A three-phase rollout is proposed to build momentum and ensure long-term success
 * [cite_start]**A Win for Zomato:** Deepens user engagement, builds a defensible social moat, and drives revenue through Zomato Pay adoption[cite: 342].
 
 ---
-[cite_start]This case study was created by Malsawmzuala Khiangte, IIT Bhubaneswar[cite: 3, 4].
+This case study was created by Malsawmzuala Khiangte, IIT Bhubaneswar[cite: 3, 4].
